@@ -2,6 +2,7 @@ https://github.com/Homebrew/homebrew-bundle
 
 -----
 install oh-my-zsh
+
 echo '. ~/.my-bashrc' >> oh-my-zsh
 
 -----
