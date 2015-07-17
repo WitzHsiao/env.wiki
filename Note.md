@@ -5,4 +5,6 @@ install oh-my-zsh
 echo '. ~/.my-bashrc' >> oh-my-zsh
 
 -----
-install oh-my-git by zsh
+macos.sh for mac os
+install xcode commandline
+install homebrew
