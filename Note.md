@@ -1,5 +1,8 @@
 https://github.com/Homebrew/homebrew-bundle
 
+Droid+Sans+Mono+Awesome.ttf
+https://github.com/gabrielelana/awesome-terminal-fonts/tree/patching-strategy
+
 -----
 install oh-my-zsh
 
